@@ -1,0 +1,13 @@
+{
+  "name": "battle-royale-3d",
+  "version": "1.0.0",
+  "description": "A 3D Battle Royale starter engine with vehicles and horses.",
+  "main": "index.html",
+  "dependencies": {
+    "three": "^0.160.0",
+    "cannon-es": "^0.20.0"
+  },
+  "scripts": {
+    "start": "npx http-server ."
+  }
+}

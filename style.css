@@ -1,0 +1,47 @@
+body { margin: 0; overflow: hidden; background: #000; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+#crosshair {
+    position: fixed; top: 50%; left: 50%;
+    width: 14px; height: 14px;
+    border: 2px solid rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 10;
+}
+
+#ui {
+    position: fixed; bottom: 30px; width: 100%;
+    display: flex; justify-content: space-between;
+    padding: 0 50px; box-sizing: border-box;
+    color: white; pointer-events: none;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.stat-bar {
+    width: 250px; height: 12px;
+    background: rgba(0,0,0,0.5);
+    border: 1px solid #fff;
+    margin-bottom: 5px;
+}
+
+.fill { height: 100%; transition: width 0.3s; }
+.red { background: #ff4747; width: 100%; }
+
+.ammo-container { text-align: right; font-size: 24px; font-weight: bold; }
+#weapon-name { display: block; font-size: 14px; color: #aaa; }
+
+#interaction-prompt {
+    position: fixed; top: 60%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.6);
+    padding: 10px 20px; border-radius: 5px;
+    display: none;
+}
+
+#blocker {
+    position: absolute; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    display: flex; justify-content: center; align-items: center;
+    color: white; text-align: center; cursor: pointer; z-index: 100;
+}

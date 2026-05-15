@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Battle Royale - Free Fire Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="crosshair"></div>
+    
+    <div id="ui">
+        <div class="stats-container">
+            <div class="stat-bar"><div id="hp-bar" class="fill red"></div></div>
+            <div class="stat-text">HP: <span id="hp-val">100</span></div>
+        </div>
+        <div class="ammo-container">
+            <span id="weapon-name">M4A1</span>
+            <span id="ammo-val">30 / 90</span>
+        </div>
+        <div id="interaction-prompt">PRESS [F] TO INTERACT</div>
+    </div>
+
+    <div id="blocker">
+        <div id="instructions">
+            <h1>BATTLE ROYALE 3D</h1>
+            <p>(W, A, S, D) - Move<br/>(SPACE) - Jump<br/>(MOUSE) - Look / Shoot<br/>(F) - Enter Vehicle/Horse / Doors<br/>(CLICK TO START)</p>
+        </div>
+    </div>
+
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+                "cannon-es": "https://cdn.jsdelivr.net/npm/cannon-es@0.20.0/dist/cannon-es.js"
+            }
+        }
+    </script>
+    <script type="module" src="src/main.js"></script>
+</body>
+</html>
